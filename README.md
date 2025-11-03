@@ -20,22 +20,10 @@ It also DMs the server owner privately whenever it deletes or blocks suspicious 
 
 ---
 
-## ⚙️ Setup Instructions
-
-### 1️⃣ Requirements
-
-Make sure you have:
-- Python **3.9 or newer**
-- A Discord bot application with a valid bot **token**
-- The following **Discord intents** enabled in the Developer Portal:
-  - `Message Content Intent`
-  - `Server Members Intent`
-  - `Guilds Intent`
-
----
-
-### 2️⃣ Clone or Download
-
 ```bash
 git clone https://github.com/yourusername/discord-security-bot.git
 cd discord-security-bot
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
